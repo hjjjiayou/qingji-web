@@ -1,0 +1,24 @@
+{
+    "description":  "本地记账",
+    "short_name":  "青记",
+    "background_color":  "#F3F7F6",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "./icon-192.png"
+                  },
+                  {
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "./icon-512.png"
+                  }
+              ],
+    "lang":  "zh-CN",
+    "orientation":  "portrait",
+    "theme_color":  "#0F7A6C",
+    "display":  "standalone",
+    "name":  "青记",
+    "scope":  "./",
+    "start_url":  "./"
+}
