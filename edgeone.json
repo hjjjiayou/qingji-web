@@ -1,7 +1,0 @@
-{
-  "name": "qingji",
-  "redirects": [],
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
-}
